@@ -624,3 +624,4 @@ index.html
             <button class="btn-icon" onclick="clearCurrentChat()" title="Clear chat history">🗑️</button>
         </div>
         <div class=
+        dotnet nuget add source --username USERNAME --password ${{ secrets.GITHUB_TOKEN }} --store-password-in-clear-text --name github "https://nuget.pkg.github.com/NAMESPACE/index.json"
